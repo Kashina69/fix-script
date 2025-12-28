@@ -1,0 +1,1 @@
+document.querySelectorAll('audio').forEach(audio => audio.playbackRate = 1.5);

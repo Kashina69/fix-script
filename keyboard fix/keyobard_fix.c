@@ -12,9 +12,9 @@ typedef struct
 
 // Define the key sequences to block
 KeySequence blockedSequences[] = {
-    {0x39, 0xBB, 0.5}, // '9' followed by '=' within 0.5 seconds
-    {0x4B, 0xDE, 0.5},  // "'" followed by 'k' within 0.5 seconds
- {0x4F, 0xDD, 0.5}  // 'o' followed by ']' within 0.5 seconds
+    {0x39, 0xBB, 0.7}, // '9' followed by '=' within 0.5 seconds
+    {0x4B, 0xDE, 0.7},  // "'" followed by 'k' within 0.5 seconds
+ {0x4F, 0xDD, 0.7}  // 'o' followed by ']' within 0.5 seconds
     // Add more sequences here...
 };
 

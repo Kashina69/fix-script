@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 def is_english(caption):
     # Detect "English" and absence of "Chinese" or "Japanese"
     text = caption.lower()
-    return "english" in text and not ("chinese" in text or "japanese" in text)
+    return not ("chinese" in text or "japanese" in text)
 
 def collect_english_dojin_links():
     base_url = "https://nhentai.net/search/?q=danimaru&page={}&sort=popular"
